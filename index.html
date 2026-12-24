@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paszport sera Łąkowego</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Wersja pokazowa. Firma i wszystkie dane są fikcyjne.">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111a35);--ink:light-dark(#14204a,#eef1fb);--mut:light-dark(#4d5777,#b3bcd8);--line:light-dark(#d9deec,#33406a);--soft:light-dark(#eef2fc,#1a2650);--blue:light-dark(#1d3fa6,#a9bcff);--cobalt:#1d3fa6;--butter:light-dark(#ffd54d,#f0bf35);--on:#14204a;--grass:#4f8f3a;--red:light-dark(#b3201a,#ff9d94)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,.serif{font-family:'Young Serif',Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:18px;line-height:1.3}
+a{color:var(--blue)}svg{display:block;max-width:100%}.scroll{overflow-x:auto}
+.band{padding:clamp(32px,5vw,64px) max(16px,calc((100% - 1200px)/2),4vw)}
+.butter{background:var(--butter);color:var(--on)}.butter a{color:var(--cobalt)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border:2px solid transparent;border-radius:6px;background:var(--cobalt);color:#fff!important;font:600 16px/1.2 Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:inherit!important;border-color:currentColor}.btn.red{background:#b3201a}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#bar{position:sticky;top:0;z-index:9;background:var(--cobalt);color:#fff;display:flex;gap:4px 20px;align-items:center;justify-content:space-between;padding:0 max(16px,4vw)}
+#bar b{font:400 19px 'Young Serif',serif}#bar nav{display:flex}
+#bar a{color:#fff;text-decoration:none;padding:12px;font-weight:500;border-bottom:3px solid transparent;white-space:nowrap}#bar a[aria-current]{border-color:var(--butter)}
+@media(max-width:560px){#bar b{display:none}#bar nav{width:100%;justify-content:space-between}#bar a{padding:12px 4px;font-size:15px}}
+</style>
+<header id="bar"><b>Paszport</b><nav aria-label="Widoki pokazu"><a href="#start">Początek</a><a href="#klient-lakowy">Portal klienta</a><a href="#firma">Portal firmy</a></nav></header>
+
+<main id="v-start">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px 40px;align-items:center;padding-block:clamp(24px,4vw,56px)}
+.butter.hero{padding-bottom:0}.hero>div:first-child{padding-bottom:clamp(24px,4vw,56px)}.hero p{font-size:18px;margin:18px 0 26px;max-width:46ch}.hero small{display:block;margin-top:18px;font-size:14px}
+.pic{position:relative}.pic>svg{width:100%}
+.tag{position:absolute;right:3%;bottom:2%;width:31%;max-width:180px;min-width:112px;background:#fff;color:var(--on);padding:9px 9px 7px;border-radius:4px;box-shadow:5px 6px 0 #14204a33;text-align:center;font:600 13px/1.25 Figtree,sans-serif}
+.tag svg{width:100%;margin-bottom:5px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.pic{order:-1}}
+</style>
+<section class="band butter hero">
+<div><h1>Jeden kod na serze, dwa portale</h1>
+<p>Klient skanuje kod i widzi, skąd pochodzi mleko. Mleczarnia pod tym samym kodem ma całą historię partii: od gospodarstwa do sklepu.</p>
+<div class="row"><a class="btn" style="color:#fff" href="#klient-lakowy">Zobacz jako klient</a><a class="btn alt" href="#firma-lakowy">Zobacz jako firma</a></div>
+<small>Wersja pokazowa. Mleczarnia Trzy Łąki, gospodarstwa, sklepy i wszystkie dane są fikcyjne.</small></div>
+<div class="pic" id="pic"></div>
+</section>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:32px 48px;align-items:start}
+.two h2{margin-bottom:8px}.two>div>p{color:var(--mut);margin-bottom:20px;max-width:56ch}
+.phone{border:9px solid #14204a;border-radius:34px;overflow:hidden;height:566px;background:var(--bg);position:relative}
+:root[data-theme=dark] .phone{border-color:#33406a}
+.win{border:1px solid var(--line);border-radius:8px;overflow:hidden}.win .f{padding:18px}
+.wb{background:#0f2a3a;color:#e6eef2;padding:10px 16px;font-weight:600;font-size:14px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}.nums b{display:block;font-size:24px;line-height:1.2}.nums span{font-size:14px;color:var(--mut)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.phone{max-width:330px;width:100%;margin:auto}}
+</style>
+<section class="band two">
+<div><h2>Portal klienta</h2><p>Otwiera się w telefonie, bez aplikacji i logowania.</p><div class="phone" id="phone" inert></div></div>
+<div><h2>Portal firmy</h2><p>Ta sama partia po zalogowaniu: składniki, dokumenty, pomiary i odbiorcy.</p>
+<div class="win"><div class="wb">Partia P-26-004871-3, ser Łąkowy 250 g</div><div class="f"><div class="scroll" id="wing" tabindex="0" aria-label="Genealogia partii"></div>
+<div class="nums"><div><b>2</b><span>dostawy mleka u źródła</span></div><div><b>1&nbsp;100</b><span>sztuk wydanych do 2 odbiorców</span></div><div><b>440</b><span>sztuk na stanie</span></div></div></div></div></div>
+</section>
+<style>
+.pairs{background:var(--soft)}.pairs table{width:100%;border-collapse:collapse;margin-top:22px}
+.pairs th,.pairs td{text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-top:1px solid var(--line)}.pairs thead th{border:0;font:400 21px 'Young Serif',serif}.pairs tbody th{width:19%}
+@media(max-width:600px){.pairs thead{display:none}.pairs tr{display:block;border-top:1px solid var(--line);padding:12px 0}.pairs tbody th,.pairs td{display:block;width:auto;border:0;padding:2px 0}.pairs td::before{content:attr(data-l) ": ";font-weight:600}}
+</style>
+<section class="band pairs"><h2>Klient widzi ogólny obraz, firma szczegóły</h2>
+<table><thead><tr><th></th><th>Klient</th><th>Firma</th></tr></thead><tbody>
+<tr><th>Pochodzenie mleka</th><td data-l="Klient">Województwo, życie i żywienie krów, gospodarstwo za jego zgodą</td><td data-l="Firma">Każdy dostawca, numer partii, litry, temperatura i badanie przy odbiorze, karta gospodarstwa z terminem ważności</td></tr>
+<tr><th>Produkcja</th><td data-l="Klient">Składniki i osiem etapów opisanych prostym językiem</td><td data-l="Firma">Dokumenty, stanowiska, godziny, operatorzy i bilans masy</td></tr>
+<tr><th>Dojrzewanie</th><td data-l="Klient">Ile dni ser leżał w dojrzewalni</td><td data-l="Firma">Temperatura tydzień po tygodniu, limity i przekroczenia</td></tr>
+<tr><th>Wycofanie</th><td data-l="Klient">Czerwone ostrzeżenie zamiast opisu produktu</td><td data-l="Firma">Lista partii i odbiorców, blokada stanu, decyzja</td></tr>
+</tbody></table></section>
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:24px 32px;margin-top:22px}.steps li{border-top:3px solid var(--cobalt);padding-top:12px}.steps p{color:var(--mut);margin:4px 0 8px}</style>
+<section class="band"><h2>Pokaz w pięciu krokach</h2><ol class="steps">
+<li><h3>Skanuj kod</h3><p>Telefonem, z etykiety na górze strony.</p></li>
+<li><h3>Porównaj dwa sery</h3><p>Hasło o wypasie ma tylko Łąkowy, bo Kanapkowy powstał też z mleka z chowu oborowego.</p><a href="#klient-kanapkowy">Ser Kanapkowy</a></li>
+<li><h3>Pokaż historię partii</h3><p>Od sztuki sera do dostawy mleka.</p><a href="#firma-lakowy">Karta partii</a></li>
+<li><h3>Wycofaj partię mleka</h3><p>Wybierz podejrzaną dostawę, zablokuj stan i zatwierdź decyzję.</p><a href="#firma-wycofanie">Wycofanie</a></li>
+<li><h3>Wróć do klienta</h3><p>Pod tym samym kodem jest teraz ostrzeżenie.</p><a href="#klient-kanapkowy">Portal klienta</a></li>
+</ol></section>
+</main>
+
+<style>
+.pick{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:8px max(16px,4vw);background:var(--soft);font-size:15px}.pick a{padding:8px 0}.pick a[aria-current]{color:inherit;font-weight:700;text-decoration:none}
+.kh{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 40px;align-items:center}.kh .lead{font-size:18px;margin-top:14px;max-width:44ch}
+.claim{display:inline-block;background:var(--grass);background:#2f6b22;color:#fff;padding:10px 16px;border-radius:6px;font-weight:600;margin-top:20px}
+.brand{font-weight:600;margin-bottom:14px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--cobalt);color:#fff;padding-block:20px}.facts dt{font-size:14px;opacity:.85}.facts dd{font-weight:600;font-size:17px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}.cols h2{margin-bottom:18px}
+.sh{margin-bottom:16px}.sh div{display:flex;justify-content:space-between;font-weight:600}.sh i{display:block;height:18px;background:var(--soft);border-radius:3px;margin-top:4px;overflow:hidden}.sh i i{margin:0;background:var(--c);border-radius:0}
+.farm{border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+.how li{position:relative;padding:0 0 22px 32px}.how li::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--butter);box-shadow:inset 0 0 0 3px var(--cobalt)}.how li:not(:last-child)::after{content:"";position:absolute;left:6px;top:22px;bottom:-2px;width:2px;background:var(--line)}.how p{color:var(--mut)}
+.taste p+p{margin-top:12px}.taste dl{margin-top:20px;border-top:1px solid var(--line)}.taste dl div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}.taste dd{font-weight:600;text-align:right}
+.ing ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin-top:26px}.ing svg{width:84px;height:84px;margin-bottom:12px}.ing p{color:var(--mut);margin-top:4px}.sub{margin-top:10px;max-width:62ch}
+.proc ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 36px;margin-top:28px}.proc li{border-top:3px solid var(--cobalt);padding-top:12px}.proc b{display:block;font:400 25px/1.15 'Young Serif',Georgia,serif;margin-bottom:6px}.proc p{margin-top:4px}
+@media(max-width:900px){.ing ul,.proc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.ing ul,.proc ol{grid-template-columns:minmax(0,1fr)}.ing li{display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 16px}.ing svg{width:64px;height:64px;grid-row:span 2}}
+.nut{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}.nut td{padding:5px 0;border-bottom:1px solid var(--line)}.nut td+td{text-align:right;white-space:nowrap}
+.cows{background:var(--soft)}.cows h2{margin-bottom:22px}.cows dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 36px}.cows dt{font-weight:600;font-size:18px;border-top:3px solid var(--grass);padding-top:12px}.cows dd{color:var(--mut);margin-top:4px}@media(max-width:900px){.cows dl{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.cows dl{grid-template-columns:minmax(0,1fr)}}
+.foot .cols{grid-template-columns:repeat(3,minmax(0,1fr))}.foot p{color:var(--mut);margin-top:4px}
+.stop{background:#b3201a;color:#fff}.stop p{font-size:19px;margin-top:14px;max-width:56ch}
+@media(max-width:760px){.kh,.cols,.foot .cols{grid-template-columns:minmax(0,1fr)}.kh .art{order:-1;max-width:400px}.facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}
+.phone .kh,.phone .cols{grid-template-columns:minmax(0,1fr)}.phone .art{order:-1}.phone .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.phone .band{padding:20px 18px}.phone h1{font-size:30px}.phone .lead{font-size:16px}
+</style>
+<main id="v-klient" hidden></main>
+
+<style>
+#v-firma,.win{--bg:light-dark(#f3f5f7,#1b1f23);--sf:light-dark(#fff,#24292e);--ink:light-dark(#1b2229,#e8ebee);--mut:light-dark(#5e6b78,#a3adb7);--line:light-dark(#d8dfe5,#3a4148);--soft:light-dark(#e6f4f3,#1e3b3a);--blue:light-dark(#0e7c7b,#5cc4bd);--red:light-dark(#c42b1c,#ff9d94);background:var(--bg);color:var(--ink)}
+.win{background:var(--sf)}
+#v-firma{display:grid;grid-template-columns:210px minmax(0,1fr);min-height:calc(100vh - 50px)}
+#v-firma h1,#v-firma h2{font-family:Figtree,sans-serif;font-weight:600}#v-firma h1{font-size:28px}#v-firma h2{font-size:19px;margin-bottom:12px}
+#v-firma .btn{background:#0e7c7b;font-size:15px}#v-firma .btn.alt{background:none}#v-firma .btn.red{background:#c42b1c}
+.side{background:#0f2a3a;color:#e6eef2;padding:20px 0}.side p{padding:0 18px 16px;font-weight:600;line-height:1.3}.side p span{display:block;font-weight:400;font-size:14px;color:#a9bcc8}
+.side a{display:block;color:#e6eef2;text-decoration:none;padding:12px 18px}.side a[aria-current]{background:#0e7c7b}
+.app{padding:24px clamp(16px,2.5vw,36px) 48px;max-width:1240px}.app>*+*{margin-top:18px}
+.box{background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:18px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.g3 b{display:block;font-size:26px;line-height:1.2}
+.m{color:var(--mut)}.app table{width:100%;border-collapse:collapse;font-size:15px}.app th{text-align:left;color:var(--mut);font-weight:500}.app th,.app td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}.app .n{text-align:right;white-space:nowrap}.app tr:last-child td{border:0}
+.st{display:inline-block;padding:2px 10px;border-radius:4px;font-size:14px;font-weight:600;white-space:nowrap}.ok{background:light-dark(#e7f5ec,#1d3b29);color:light-dark(#0c6334,#8bdcab)}.bad{background:light-dark(#fde7e9,#4a2220);color:light-dark(#a52115,#ffb0a8)}.neu{background:light-dark(#eceff2,#333a41);color:light-dark(#4b5763,#c0c8d0)}.warn{background:light-dark(#fff4ce,#443814);color:light-dark(#7d4a00,#ffd98a)}
+.app input,.app select{width:100%;min-height:46px;padding:8px 12px;font:16px Figtree,sans-serif;border:1px solid var(--mut);border-radius:6px;background:var(--sf);color:var(--ink)}
+.lh{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:20px;align-items:start}.lh .q{background:#fff;padding:8px;border-radius:4px;border:1px solid var(--line)}
+.ln{display:block;white-space:nowrap}.gr text{font:600 13px Figtree,sans-serif;fill:var(--ink)}.gr .s{font-weight:400;fill:var(--mut);font-size:12.5px}.gr svg{min-width:900px;width:100%}.win .gr svg{min-width:720px}
+.app tr td:first-child{overflow-wrap:normal}
+@media(max-width:900px){#v-firma{grid-template-columns:minmax(0,1fr);align-content:start}.side{display:flex;overflow-x:auto;padding:0}.side p{display:none}.side a{flex:none;padding:12px 9px;font-size:15px}.side{padding:0 7px}.g2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.g3{gap:10px}.g3 .box{padding:12px}.g3 b{font-size:21px}.g3 span{font-size:14px}.lh{grid-template-columns:minmax(0,1fr) 96px}
+.app .stack thead{display:none}.app .stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.app .stack td{display:block;border:0;padding:2px 0;text-align:left}.app .stack td[data-l]::before{content:attr(data-l) ": ";color:var(--mut)}}
+</style>
+<main id="v-firma" hidden><aside class="side"><p>Mleczarnia Trzy Łąki<span>Anna Zielińska, technolog</span></p><nav id="side" style="display:contents"><a href="#firma">Partie</a><a href="#firma-lakowy">Ser Łąkowy</a><a href="#firma-kanapkowy">Ser Kanapkowy</a><a href="#firma-wycofanie">Wycofanie</a></nav></aside><div class="app" id="app"></div></main>
+
+<script>{
+const $=i=>document.getElementById(i), nf=n=>n.toLocaleString('pl-PL',{useGrouping:'always'});
+const QR={"lakowy": {"n": 39, "d": "M3 3.5h7M11 3.5h2M15 3.5h1M17 3.5h5M23 3.5h1M26 3.5h1M29 3.5h7M3 4.5h1M9 4.5h1M12 4.5h1M15 4.5h3M20 4.5h1M22 4.5h2M29 4.5h1M35 4.5h1M3 5.5h1M5 5.5h3M9 5.5h1M12 5.5h2M15 5.5h1M17 5.5h1M20 5.5h1M23 5.5h2M26 5.5h2M29 5.5h1M31 5.5h3M35 5.5h1M3 6.5h1M5 6.5h3M9 6.5h1M11 6.5h1M14 6.5h2M21 6.5h1M29 6.5h1M31 6.5h3M35 6.5h1M3 7.5h1M5 7.5h3M9 7.5h1M11 7.5h1M13 7.5h1M15 7.5h1M17 7.5h4M25 7.5h2M29 7.5h1M31 7.5h3M35 7.5h1M3 8.5h1M9 8.5h1M11 8.5h2M15 8.5h3M19 8.5h2M22 8.5h1M29 8.5h1M35 8.5h1M3 9.5h7M11 9.5h1M13 9.5h1M15 9.5h1M17 9.5h1M19 9.5h1M21 9.5h1M23 9.5h1M25 9.5h1M27 9.5h1M29 9.5h7M11 10.5h1M13 10.5h2M17 10.5h1M20 10.5h1M23 10.5h2M3 11.5h1M7 11.5h1M9 11.5h5M20 11.5h1M22 11.5h1M24 11.5h9M35 11.5h1M3 12.5h3M7 12.5h2M10 12.5h2M16 12.5h3M21 12.5h1M24 12.5h1M26 12.5h1M28 12.5h1M32 12.5h3M3 13.5h1M5 13.5h5M11 13.5h1M14 13.5h2M18 13.5h4M23 13.5h1M25 13.5h3M32 13.5h1M34 13.5h1M3 14.5h1M11 14.5h3M19 14.5h2M24 14.5h4M29 14.5h1M3 15.5h8M14 15.5h1M16 15.5h2M19 15.5h3M23 15.5h2M27 15.5h1M29 15.5h4M34 15.5h2M4 16.5h4M11 16.5h3M16 16.5h4M21 16.5h1M24 16.5h1M26 16.5h1M30 16.5h1M33 16.5h1M3 17.5h1M7 17.5h1M9 17.5h3M13 17.5h1M16 17.5h1M18 17.5h1M21 17.5h1M23 17.5h1M26 17.5h4M34 17.5h1M16 18.5h1M20 18.5h2M24 18.5h2M27 18.5h3M4 19.5h3M8 19.5h2M12 19.5h4M17 19.5h2M20 19.5h1M23 19.5h2M26 19.5h1M29 19.5h1M31 19.5h2M34 19.5h1M3 20.5h1M5 20.5h1M7 20.5h1M10 20.5h4M17 20.5h5M24 20.5h1M26 20.5h1M28 20.5h1M32 20.5h2M3 21.5h1M7 21.5h4M12 21.5h4M17 21.5h2M20 21.5h2M26 21.5h3M30 21.5h1M32 21.5h1M34 21.5h1M3 22.5h1M5 22.5h4M10 22.5h1M15 22.5h4M20 22.5h2M24 22.5h1M26 22.5h1M30 22.5h1M34 22.5h2M3 23.5h2M6 23.5h1M8 23.5h2M15 23.5h2M20 23.5h1M22 23.5h3M27 23.5h3M31 23.5h2M3 24.5h1M5 24.5h1M7 24.5h1M11 24.5h2M14 24.5h1M17 24.5h5M24 24.5h1M26 24.5h1M28 24.5h1M30 24.5h1M33 24.5h2M5 25.5h1M9 25.5h1M11 25.5h1M14 25.5h1M16 25.5h1M18 25.5h1M20 25.5h1M24 25.5h1M26 25.5h1M29 25.5h3M33 25.5h2M6 26.5h1M10 26.5h4M15 26.5h3M19 26.5h3M23 26.5h2M26 26.5h1M29 26.5h3M34 26.5h1M3 27.5h2M6 27.5h5M13 27.5h1M15 27.5h6M24 27.5h2M27 27.5h6M11 28.5h2M16 28.5h1M18 28.5h3M27 28.5h1M31 28.5h1M33 28.5h2M3 29.5h7M11 29.5h1M13 29.5h1M15 29.5h1M18 29.5h4M25 29.5h1M27 29.5h1M29 29.5h1M31 29.5h2M3 30.5h1M9 30.5h1M12 30.5h3M18 30.5h3M22 30.5h1M24 30.5h1M27 30.5h1M31 30.5h1M34 30.5h2M3 31.5h1M5 31.5h3M9 31.5h1M11 31.5h1M14 31.5h1M16 31.5h1M18 31.5h1M20 31.5h1M22 31.5h4M27 31.5h6M3 32.5h1M5 32.5h3M9 32.5h1M13 32.5h2M17 32.5h3M21 32.5h1M29 32.5h3M3 33.5h1M5 33.5h3M9 33.5h1M12 33.5h1M14 33.5h2M17 33.5h2M20 33.5h2M23 33.5h2M26 33.5h1M29 33.5h5M3 34.5h1M9 34.5h1M14 34.5h1M17 34.5h4M22 34.5h1M24 34.5h1M27 34.5h3M3 35.5h7M11 35.5h2M14 35.5h1M16 35.5h1M20 35.5h1M24 35.5h4M29 35.5h1M32 35.5h1M35 35.5h1"}, "kanapkowy": {"n": 43, "d": "M3 3.5h7M11 3.5h1M15 3.5h1M17 3.5h1M20 3.5h3M24 3.5h1M26 3.5h2M29 3.5h1M33 3.5h7M3 4.5h1M9 4.5h1M11 4.5h1M14 4.5h1M16 4.5h4M21 4.5h1M23 4.5h1M25 4.5h1M28 4.5h1M33 4.5h1M39 4.5h1M3 5.5h1M5 5.5h3M9 5.5h1M11 5.5h1M14 5.5h1M16 5.5h2M23 5.5h3M27 5.5h3M33 5.5h1M35 5.5h3M39 5.5h1M3 6.5h1M5 6.5h3M9 6.5h1M15 6.5h2M19 6.5h2M22 6.5h3M28 6.5h1M30 6.5h2M33 6.5h1M35 6.5h3M39 6.5h1M3 7.5h1M5 7.5h3M9 7.5h1M11 7.5h1M13 7.5h1M17 7.5h2M20 7.5h1M22 7.5h1M29 7.5h1M33 7.5h1M35 7.5h3M39 7.5h1M3 8.5h1M9 8.5h1M13 8.5h1M15 8.5h1M17 8.5h5M24 8.5h1M26 8.5h1M31 8.5h1M33 8.5h1M39 8.5h1M3 9.5h7M11 9.5h1M13 9.5h1M15 9.5h1M17 9.5h1M19 9.5h1M21 9.5h1M23 9.5h1M25 9.5h1M27 9.5h1M29 9.5h1M31 9.5h1M33 9.5h7M12 10.5h1M14 10.5h3M22 10.5h3M27 10.5h2M30 10.5h2M3 11.5h1M6 11.5h10M18 11.5h2M21 11.5h4M26 11.5h2M29 11.5h1M31 11.5h2M35 11.5h1M37 11.5h3M4 12.5h1M11 12.5h1M16 12.5h1M23 12.5h3M30 12.5h1M34 12.5h2M37 12.5h2M3 13.5h3M9 13.5h1M12 13.5h1M14 13.5h4M21 13.5h1M24 13.5h1M27 13.5h1M30 13.5h3M34 13.5h2M39 13.5h1M4 14.5h1M7 14.5h1M12 14.5h2M18 14.5h1M20 14.5h1M25 14.5h1M29 14.5h1M31 14.5h2M35 14.5h5M3 15.5h7M12 15.5h1M15 15.5h1M22 15.5h1M27 15.5h1M30 15.5h2M33 15.5h2M39 15.5h1M6 16.5h3M10 16.5h1M13 16.5h4M18 16.5h3M25 16.5h2M28 16.5h1M30 16.5h2M35 16.5h2M8 17.5h4M13 17.5h1M18 17.5h1M20 17.5h1M22 17.5h4M28 17.5h1M30 17.5h1M32 17.5h2M35 17.5h5M4 18.5h3M10 18.5h1M15 18.5h1M20 18.5h3M26 18.5h1M29 18.5h1M31 18.5h4M36 18.5h3M3 19.5h1M5 19.5h1M9 19.5h1M14 19.5h1M16 19.5h2M19 19.5h2M22 19.5h3M26 19.5h3M30 19.5h1M33 19.5h1M37 19.5h2M4 20.5h4M11 20.5h2M14 20.5h1M17 20.5h1M19 20.5h1M21 20.5h1M23 20.5h1M26 20.5h2M30 20.5h1M32 20.5h1M34 20.5h1M9 21.5h2M12 21.5h1M14 21.5h3M18 21.5h1M21 21.5h1M23 21.5h2M26 21.5h2M29 21.5h2M32 21.5h5M39 21.5h1M3 22.5h1M5 22.5h3M10 22.5h3M15 22.5h1M21 22.5h1M25 22.5h1M27 22.5h4M39 22.5h1M8 23.5h2M12 23.5h1M15 23.5h1M18 23.5h3M27 23.5h1M29 23.5h1M31 23.5h6M3 24.5h1M5 24.5h2M11 24.5h2M14 24.5h2M17 24.5h3M22 24.5h5M28 24.5h1M30 24.5h1M35 24.5h1M37 24.5h1M3 25.5h1M8 25.5h3M13 25.5h6M20 25.5h2M25 25.5h7M34 25.5h1M36 25.5h1M39 25.5h1M4 26.5h2M7 26.5h2M15 26.5h3M20 26.5h1M22 26.5h4M29 26.5h1M32 26.5h1M34 26.5h4M3 27.5h1M9 27.5h1M11 27.5h1M13 27.5h4M18 27.5h4M24 27.5h1M27 27.5h1M31 27.5h1M33 27.5h2M3 28.5h2M6 28.5h3M11 28.5h1M16 28.5h1M19 28.5h1M22 28.5h2M27 28.5h6M35 28.5h3M3 29.5h3M7 29.5h6M14 29.5h1M17 29.5h1M19 29.5h1M21 29.5h3M25 29.5h1M28 29.5h1M30 29.5h1M33 29.5h1M35 29.5h1M38 29.5h2M3 30.5h1M7 30.5h2M10 30.5h2M18 30.5h1M21 30.5h1M23 30.5h1M25 30.5h1M27 30.5h1M29 30.5h1M32 30.5h2M37 30.5h1M39 30.5h1M3 31.5h1M9 31.5h1M11 31.5h1M13 31.5h1M19 31.5h1M23 31.5h1M27 31.5h2M31 31.5h9M11 32.5h1M13 32.5h1M17 32.5h2M21 32.5h3M25 32.5h1M27 32.5h2M31 32.5h1M35 32.5h1M37 32.5h2M3 33.5h7M11 33.5h2M14 33.5h1M16 33.5h1M18 33.5h2M22 33.5h1M24 33.5h4M31 33.5h1M33 33.5h1M35 33.5h1M39 33.5h1M3 34.5h1M9 34.5h1M11 34.5h1M17 34.5h2M20 34.5h4M25 34.5h1M28 34.5h1M30 34.5h2M35 34.5h1M39 34.5h1M3 35.5h1M5 35.5h3M9 35.5h1M11 35.5h1M16 35.5h1M18 35.5h1M24 35.5h2M29 35.5h7M39 35.5h1M3 36.5h1M5 36.5h3M9 36.5h1M11 36.5h1M17 36.5h1M19 36.5h3M24 36.5h1M26 36.5h1M28 36.5h1M30 36.5h4M37 36.5h1M39 36.5h1M3 37.5h1M5 37.5h3M9 37.5h1M13 37.5h1M16 37.5h4M22 37.5h2M25 37.5h2M29 37.5h1M35 37.5h1M37 37.5h1M39 37.5h1M3 38.5h1M9 38.5h1M13 38.5h1M17 38.5h1M19 38.5h2M22 38.5h2M25 38.5h1M29 38.5h1M33 38.5h1M35 38.5h5M3 39.5h7M11 39.5h1M14 39.5h1M16 39.5h1M18 39.5h1M23 39.5h1M26 39.5h1M30 39.5h5M36 39.5h1M39 39.5h1"}};
+const qr=k=>QR[k]?`<svg viewBox="0 0 ${QR[k].n} ${QR[k].n}" role="img" aria-label="Kod QR partii" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h99v99H0z"/><path d="${QR[k].d}" stroke="#000" fill="none"/></svg>`:'';
+
+// ---- dane pokazowe: partie, powiązania, odbiorcy ----
+const L={
+A:{no:'P-26-002310-4',n:'Mleko surowe',g:'Mleko, Nowakowie',src:'Gospodarstwo Nowaków',q:0,u:'l',x:0,y:8,d:'10.06.2026',vol:3000,t:'3,8',chow:'wypas pastwiskowy',reg:'podlaskie',ok:'tak',h:'06:20'},
+B:{no:'P-26-002311-1',n:'Mleko surowe',g:'Mleko, Wysocki',src:'Gospodarstwo Rolne Wysocki',q:0,u:'l',x:0,y:78,d:'10.06.2026',vol:3000,t:'4,1',chow:'wypas pastwiskowy',reg:'podlaskie',ok:'nie',h:'06:55'},
+C:{no:'P-26-002312-8',n:'Mleko surowe',g:'Mleko, Kalinowo',src:'Ferma Kalinowo',q:0,u:'l',x:0,y:158,d:'10.06.2026',vol:3000,t:'3,6',chow:'chów oborowy',reg:'mazowieckie',ok:'nie',h:'07:40'},
+P1:{no:'P-26-002318-0',n:'Mleko pasteryzowane',g:'Mleko pasteryzowane',q:0,u:'l',x:207,y:43,d:'10.06.2026'},
+P2:{no:'P-26-002319-7',n:'Mleko pasteryzowane',g:'Mleko pasteryzowane',q:0,u:'l',x:207,y:158,d:'10.06.2026'},
+K:{no:'P-26-002287-5',n:'Kultury i podpuszczka',g:'Kultury, podpuszczka',q:5.5,u:'kg',x:207,y:246,d:'02.06.2026'},
+F1:{no:'P-26-002325-6',n:'Ser świeży',g:'Ser świeży',q:0,u:'kg',x:414,y:43,d:'11.06.2026'},
+F2:{no:'P-26-002326-3',n:'Ser świeży',g:'Ser świeży',q:0,u:'kg',x:414,y:158,d:'11.06.2026'},
+O:{no:'P-26-003902-2',n:'Folia z etykietą',g:'Folia z etykietą',q:1460,u:'szt.',x:414,y:246,d:'01.09.2026'},
+W1:{no:'P-26-004871-3',n:'Ser Łąkowy 250 g',g:'Ser Łąkowy 250 g',q:440,u:'szt.',x:621,y:43,d:'14.12.2026',k:'lakowy',out:[['Delikatesy Pod Lipą',480,'15.12.2026'],['Zielony Rynek',620,'15.12.2026']]},
+W2:{no:'P-26-003955-9',n:'Ser Kanapkowy 250 g',g:'Ser Kanapkowy 250 g',q:150,u:'szt.',x:621,y:158,d:'14.09.2026',k:'kanapkowy',out:[['Zielony Rynek',600,'16.09.2026'],['Hurtownia Spichlerz',1250,'17.09.2026']]}};
+const R={'Delikatesy Pod Lipą':8,'Zielony Rynek':100,'Hurtownia Spichlerz':192};
+const E=[['A','P1'],['B','P1'],['C','P2'],['P1','F1'],['P1','F2'],['P2','F2'],['K','F1'],['K','F2'],['F1','W1'],['F2','W2'],['O','W1'],['O','W2']];
+const walk=(id,a,b,s=new Set([id]))=>{for(const e of E)if(e[a]===id&&!s.has(e[b])){s.add(e[b]);walk(e[b],a,b,s)}return s};
+const fwd=id=>walk(id,0,1),back=id=>walk(id,1,0);
+
+const P={
+lakowy:{taste:['Zwarty i lekko kruchy, z orzechową nutą i słodkawym finiszem. Po sześciu miesiącach mogą się w nim pojawić drobne, chrupiące kryształki. To naturalny znak dojrzałości, a nie sól ani piasek.','Wyjmij go z lodówki pół godziny przed podaniem. Pasuje do gruszki, orzechów i miodu, dobrze się też ściera.'],litr:'około 2,6 litra',grain:['Ziarno jak groszek','Kroimy skrzep na drobne ziarno. Im jest mniejsze, tym więcej serwatki odpływa i tym twardszy wychodzi ser.'],ripe:'Kręgi leżą na półkach i są regularnie obracane. Tracą około 8% masy, głównie wody, więc smak staje się pełniejszy.',nut:['1478 kJ / 356 kcal','28 g','18 g','0 g','0 g','26 g','1,9 g'],id:'W1',f:'F1',name:'Ser Łąkowy',days:185,mon:'6 miesięcy',lead:'Twardy ser z mleka krowiego, dojrzewał 185 dni. Kawałek 250 g.',gtin:'5901234123457',made:'14 grudnia 2026',best:'14 czerwca 2027',past:100,cows:[['Na pastwisku','Oba gospodarstwa wypasają krowy co najmniej 120 dni w roku, po 6 godzin dziennie.'],['Latem','Trawa z pastwiska i pasza uzupełniająca. Mleko na ten ser odebrano w czerwcu.'],['Zimą','Kiszonka i siano. Krowy są wtedy w oborze i na wybiegu.'],['Sprawdzone','Doradca mleczarni odwiedził oba gospodarstwa w kwietniu 2026.']],reg:['podlaskie'],src:[['A',50],['B',50]],end:'grudzień 2026',more:'Drugie gospodarstwo, z którego pochodzi mleko, też leży w województwie podlaskim.',
+docs:[['10.06.2026, 09:10–10:25','D-26-000411','Pasteryzator','M. Kruk','Mleko surowe 3 000 l + 3 000 l','Mleko pasteryzowane 6 000 l','72 °C przez 15 s','Δ 0 kg'],['11.06.2026, 05:40–11:15','D-26-000413','Kocioł serowarski 1','J. Bielak','Mleko pasteryzowane 4 000 l, kultury i podpuszczka 2 kg','Ser świeży 424 kg, serwatka 3 690 kg','Solenie w solance','Δ 8 kg, tolerancja 41 kg'],['12.06–14.12.2026','pobyt','Dojrzewalnia 1','','Ser świeży 424 kg','Ta sama partia, 390 kg','Ubytek wilgoci 34 kg','strata uzasadniona'],['14.12.2026, 06:30–12:50','D-26-000902','Krojenie i pakowanie','E. Maj','Ser 390 kg, folia 1 540 szt.','Ser Łąkowy 1 540 szt. (385 kg), okrawki 4 kg','Folia poza bilansem','Δ 1 kg, tolerancja 8 kg']]},
+kanapkowy:{taste:['Łagodny, mleczny i sprężysty, z delikatnie maślanym smakiem. Dojrzewa krócej niż Łąkowy, dlatego jest bardziej miękki i łatwo kroi się w cienkie plastry.','Dobry na kanapki i do zapiekania, bo równo się topi. Po otwarciu zawiń go w papier, żeby nie wysychał.'],litr:'około 2,5 litra',grain:['Ziarno jak orzech laskowy','Kroimy skrzep na większe ziarno. Zostaje w nim więcej serwatki, dzięki czemu ser jest miękki i łagodny.'],ripe:'Kręgi leżą na półkach i są regularnie obracane. Tracą około 6% masy, głównie wody, i nabierają maślanego smaku.',nut:['1387 kJ / 334 kcal','26 g','17 g','0 g','0 g','25 g','1,6 g'],id:'W2',f:'F2',name:'Ser Kanapkowy',days:94,mon:'3 miesiące',lead:'Łagodny ser z mleka krowiego, dojrzewał 94 dni. Kawałek 250 g.',gtin:'5901234123464',made:'14 września 2026',best:'14 marca 2027',past:40,cows:[['Na pastwisku i w oborze','Dwa gospodarstwa wypasają krowy co najmniej 120 dni w roku. W trzecim krowy żyją w oborze.'],['Latem','Na pastwisku trawa i pasza uzupełniająca, w oborze kiszonka i siano. Mleko odebrano w czerwcu.'],['Zimą','Kiszonka i siano we wszystkich trzech gospodarstwach.'],['Sprawdzone','Doradca mleczarni odwiedził trzy gospodarstwa w kwietniu 2026.']],reg:['podlaskie','mazowieckie'],src:[['A',20],['B',20],['C',60]],end:'wrzesień 2026',more:'Pozostałe mleko pochodzi z dwóch gospodarstw w województwach podlaskim i mazowieckim.',
+docs:[['10.06.2026, 09:10–10:25','D-26-000411','Pasteryzator','M. Kruk','Mleko surowe 3 000 l + 3 000 l','Mleko pasteryzowane 6 000 l','72 °C przez 15 s','Δ 0 kg'],['10.06.2026, 10:50–11:30','D-26-000412','Pasteryzator','M. Kruk','Mleko surowe 3 000 l','Mleko pasteryzowane 3 000 l','72 °C przez 15 s','Δ 0 kg'],['11.06.2026, 11:50–17:20','D-26-000414','Kocioł serowarski 2','J. Bielak','Mleko pasteryzowane 2 000 l + 3 000 l, kultury i podpuszczka 2,5 kg','Ser świeży 540 kg, serwatka 4 604 kg','Solenie w solance','Δ 8,5 kg, tolerancja 52 kg'],['12.06–14.09.2026','pobyt','Dojrzewalnia 1','','Ser świeży 540 kg','Ta sama partia, 508 kg','Ubytek wilgoci 32 kg','strata uzasadniona'],['14.09.2026, 06:20–13:40','D-26-000690','Krojenie i pakowanie','E. Maj','Ser 508 kg, folia 2 000 szt.','Ser Kanapkowy 2 000 szt. (500 kg), okrawki 6 kg','Folia poza bilansem','Δ 2 kg, tolerancja 11 kg']]}};
+
+// ---- stan pokazu: zapamiętany w przeglądarce, wspólny dla otwartych kart ----
+const KEY='paszport-pokaz-1';let S={start:'C',stage:0};
+const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&L[s.start])S=s}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const hit=id=>S.stage>0&&fwd(S.start).has(id);
+
+// ---- rysunek sera ----
+const cheese=(wax,bg)=>{const h=120;return `<svg viewBox="0 0 640 ${bg?470:400}" role="img" aria-label="Krąg sera z wyciętym kawałkiem">
+${bg?'<circle cx="520" cy="80" r="55" fill="#fff3c4"/><path d="M60 470C150 250 300 110 420 130S600 330 640 470z" fill="#9cc05a"/><path d="M0 470C40 300 130 190 240 200S480 330 560 470z" fill="#6fa544"/><path d="M0 470C90 335 200 320 330 325S560 340 640 470z" fill="#4f8f3a"/>':''}
+<g transform="translate(${bg?10:20} ${bg?22:-40})"><ellipse cx="290" cy="352" rx="262" ry="84" fill="#14204a" opacity=".2"/>
+<path d="M45 210V${210+h}A250 95 0 0 0 545 ${210+h}V210z" fill="${wax}"/><path d="M45 210V${210+h}A250 95 0 0 0 130 ${210+h+71}V281A250 95 0 0 1 45 210z" fill="#000" opacity=".16"/>
+<ellipse cx="295" cy="210" rx="250" ry="95" fill="${wax}"/><ellipse cx="295" cy="207" rx="238" ry="87" fill="#fff" opacity=".13"/>
+<path d="M295 210L455.700 282.800V${282.8+h}L295 ${210+h}z" fill="#ffe28a"/><path d="M295 210L189.300 296.100V${296.1+h}L295 ${210+h}z" fill="#f3b72e"/>
+<path d="M295 ${210+h}L455.700 ${282.8+h}A250 95 0 0 1 189.300 ${296.1+h}z" fill="${bg?'#3f7a2d':'#d9a21c'}"/>
+<path d="M295 210L455.700 282.800v9L295 219L189.300 305v-9z" fill="${wax}"/>
+<g fill="#e3a41f"><ellipse cx="345" cy="272" rx="13" ry="10"/><ellipse cx="402" cy="322" rx="17" ry="12"/><ellipse cx="340" cy="322" rx="8" ry="6"/><ellipse cx="425" cy="294" rx="7" ry="5"/></g><g fill="#cf8d12"><ellipse cx="255" cy="290" rx="9" ry="13"/><ellipse cx="222" cy="340" rx="8" ry="11"/><ellipse cx="270" cy="333" rx="5" ry="7"/></g>
+<path d="M75 185Q130 135 240 124" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".45"/></g></svg>`};
+
+// ---- genealogia ----
+const graph=(on,bad)=>{const W=172,H=54,c=bad?'var(--red)':'var(--blue)';
+const line=(x1,y1,x2,y2,a)=>`<path d="M${x1} ${y1}C${x1+20} ${y1} ${x2-20} ${y2} ${x2} ${y2}" fill="none" stroke="${a?c:'var(--line)'}" stroke-width="${a?2.5:1.5}"/>`;
+const box=(x,y,a,t,s)=>`<g opacity="${a?1:.5}"><rect x="${x+1}" y="${y}" width="${W-2}" height="${H}" rx="5" fill="var(--sf,var(--bg))" stroke="${a?c:'var(--line)'}" stroke-width="${a?2:1.2}"/><text x="${x+11}" y="${y+22}">${t}</text><text class="s" x="${x+11}" y="${y+41}">${s}</text></g>`;
+let ls=[],o='';for(const [a,b] of E){const p=L[a],q=L[b];ls.push([on.has(a)&&on.has(b),line(p.x+W,p.y+27,q.x,q.y+27,on.has(a)&&on.has(b))])}
+const got={};for(const w of['W1','W2'])for(const [r,n] of L[w].out){const a=on.has(w);ls.push([a,line(621+W,L[w].y+27,828,R[r]+27,a)]);if(a)got[r]=(got[r]||0)+n}
+for(const k in L)o+=box(L[k].x,L[k].y,on.has(k),L[k].g,L[k].no);
+for(const r in R)o+=box(828,R[r],r in got,r,r in got?nf(got[r])+' szt.':'bez tej partii');
+return `<svg viewBox="0 0 1001 304" role="img" aria-label="Schemat powiązań od dostaw mleka do odbiorców">${ls.sort((a,b)=>a[0]-b[0]).map(l=>l[1]).join('')}${o}</svg>`};
+
+// ---- składniki i etapy dla klienta ----
+const ic=b=>`<svg viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#ffd54d"/>${b}</svg>`;
+const ING=[['Mleko krowie pasteryzowane','Daje serowi białko, tłuszcz i wapń.',ic('<path d="M33 16h18v7l7 11v32a4 4 0 0 1-4 4H30a4 4 0 0 1-4-4V34l7-11z" fill="#fff"/><path d="M51 16v7l7 11v32a4 4 0 0 1-4 4h-6V16z" fill="#dbe4fb"/><path d="M26 46h32v12H26z" fill="#1d3fa6"/><rect x="31" y="12" width="22" height="7" rx="2" fill="#1d3fa6"/>')],
+['Sól','Wnika z solanki. Wydobywa smak, tworzy skórkę i chroni ser podczas dojrzewania.',ic('<path d="M20 34l13-7 13 7v15l-13 7-13-7z" fill="#fff"/><path d="M33 41l13-7v15l-13 7z" fill="#c9d6f7"/><path d="M44 47l10-5 10 5v12l-10 5-10-5z" fill="#fff"/><path d="M54 52l10-5v12l-10 5z" fill="#c9d6f7"/><path d="M48 23l7-4 7 4v8l-7 4-7-4z" fill="#fff"/><path d="M55 27l7-4v8l-7 4z" fill="#c9d6f7"/>')],
+['Kultury bakterii mlekowych','Zamieniają cukier mlekowy w kwas mlekowy i budują smak. To także od nich powstają oczka w serze.',ic('<g fill="#1d3fa6"><rect x="18" y="26" width="26" height="12" rx="6" transform="rotate(-20 31 32)"/><rect x="42" y="38" width="26" height="12" rx="6" transform="rotate(25 55 44)"/><rect x="22" y="52" width="26" height="12" rx="6" transform="rotate(8 35 58)"/></g><g fill="#fff"><circle cx="55" cy="25" r="5"/><circle cx="25" cy="46" r="4"/><circle cx="58" cy="61" r="4"/></g>')],
+['Podpuszczka mikrobiologiczna','Enzym, który ścina mleko w skrzep. Ta nie pochodzi od zwierząt. Wystarcza jej bardzo niewiele.',ic('<path d="M42 14c10 15 17 23 17 33a17 17 0 0 1-34 0c0-10 7-18 17-33z" fill="#fff"/><path d="M42 14c10 15 17 23 17 33a17 17 0 0 1-17 17z" fill="#dbe4fb"/>')]];
+const PROC=p=>[['Poniżej 5 °C','Odbiór mleka','Mleko przyjeżdża schłodzone. Zanim je przyjmiemy, mierzymy temperaturę i sprawdzamy, czy nie ma w nim antybiotyków.'],
+['72 °C, 15 sekund','Pasteryzacja','Krótkie podgrzanie niszczy groźne bakterie. Potem mleko od razu chłodzimy.'],
+['32 °C','Zaprawianie','W kotle dodajemy kultury bakterii i podpuszczkę. Po około pół godzinie mleko zamienia się w gładki skrzep.'],
+[p.grain[0],'Krojenie skrzepu',p.grain[1]],
+['Pod prasą','Formowanie','Ziarno trafia do okrągłych form. Pod naciskiem skleja się w zwarty krąg, a reszta serwatki odpływa.'],
+['Około doby','Solanka','Kręgi pływają w słonej wodzie. Sól wnika powoli od zewnątrz do środka.'],
+[p.days+' dni, 10–14 °C','Dojrzewanie',p.ripe],
+['250 g','Krojenie i pakowanie','Dojrzały ser pokroiliśmy i zapakowaliśmy '+p.made+'. Na każdym kawałku jest kod tej partii.']];
+
+// ---- portal klienta ----
+const bar=(t,v,c)=>`<div class="sh"><div><span>${t}</span><span>${v}%</span></div><i><i style="width:${v}%;--c:${c}"></i></i></div>`;
+const client=(k,mini)=>{const p=P[k],l=L[p.id],H=mini?'p class="serif" style="font-size:30px"':'h1',HE=mini?'p':'h1';
+const facts=`<dl class="band facts"><div><dt>Numer partii</dt><dd>${l.no}</dd></div><div><dt>Wyprodukowano</dt><dd>${p.made}</dd></div><div><dt>Najlepiej spożyć przed</dt><dd>${p.best}</dd></div><div><dt>Kod produktu</dt><dd>${p.gtin}</dd></div></dl>`;
+if(!mini&&S.stage===2&&hit(p.id))return `<section class="band stop"><p class="brand" style="margin:0 0 14px">Mleczarnia Trzy Łąki</p><h1>Nie jedz tego sera. Partia została wycofana.</h1><p>Dotyczy produktu ${p.name} 250 g z numerem partii ${l.no}. Zwróć go w sklepie, w którym został kupiony. Inne partie nie są objęte wycofaniem.</p></section>${facts}<section class="band"><h2>Jak sprawdzić swój ser</h2><p style="margin-top:12px;max-width:62ch">Porównaj numer partii na etykiecie z numerem powyżej. Jeśli jest inny, zeskanuj kod ze swojego opakowania: każda partia ma własną stronę.</p><p style="margin-top:20px"><a href="#firma-wycofanie">Widok przedsiębiorstwa</a></p></section>`;
+return `<section class="band butter kh"><div><p class="brand">Mleczarnia Trzy Łąki</p><${H}>${p.name}</${HE}><p class="lead">${p.lead}</p>${p.past===100?'<p class="claim">Mleko od krów z wypasu pastwiskowego</p>':''}</div><div class="art">${cheese(k==='lakowy'?'#1d3fa6':'#c23a2b')}</div></section>${facts}`+(mini?'':`
+<section class="band cols"><div><h2>Skąd pochodzi mleko</h2>${bar('Wypas pastwiskowy',p.past,'#4f8f3a')}${p.past<100?bar('Chów oborowy',100-p.past,'#d9a21c'):''}<p><b>${p.reg.length>1?'Województwa':'Województwo'}:</b> ${p.reg.join(', ')}</p><div class="farm"><h3>Gospodarstwo Nowaków</h3><p class="m">Województwo podlaskie. Krowy na pastwisku. Nazwę pokazujemy za zgodą gospodarzy.</p><p class="m" style="margin-top:8px">${p.more}</p></div></div>
+<div class="taste"><h2>Jak smakuje</h2>${p.taste.map(t=>`<p>${t}</p>`).join('')}<dl><div><dt>Mleko potrzebne na ten kawałek</dt><dd>${p.litr}</dd></div><div><dt>Czas dojrzewania</dt><dd>${p.days} dni</dd></div></dl></div></section>
+<section class="band cows"><h2>Jak żyją krowy i co jedzą</h2><dl>${p.cows.map(c=>`<div><dt>${c[0]}</dt><dd>${c[1]}</dd></div>`).join('')}</dl></section>
+<section class="band ing"><h2>Cztery składniki i nic więcej</h2><p class="sub">Bez barwników i konserwantów.</p><ul>${ING.map(i=>`<li>${i[2]}<h3>${i[0]}</h3><p>${i[1]}</p></li>`).join('')}</ul></section>
+<section class="band butter proc"><h2>Od mleka do sera</h2><ol>${PROC(p).map(x=>`<li><b>${x[0]}</b><h3>${x[1]}</h3><p>${x[2]}</p></li>`).join('')}</ol></section>
+<section class="band foot"><div class="cols"><div><h3>Wartość odżywcza w 100 g</h3><table class="nut"><tbody>${['Energia','Tłuszcz','w tym nasycone','Węglowodany','w tym cukry','Białko','Sól'].map((n,i)=>`<tr><td>${n}</td><td>${p.nut[i]}</td></tr>`).join('')}</tbody></table></div><div><h3>Alergeny</h3><p>Zawiera <b>mleko</b>.</p><h3 style="margin-top:20px">Przechowywanie</h3><p>W lodówce, w temperaturze 4–8 °C. Po otwarciu najlepiej zjeść w ciągu 7 dni.</p></div><div><h3>Producent</h3><p>Mleczarnia Trzy Łąki, województwo podlaskie. Firma fikcyjna, dane pokazowe.</p><p><a href="#firma-${k}">Widok przedsiębiorstwa</a></p></div></div></section>`)};
+
+// ---- portal firmy ----
+const stat=id=>{const l=L[id];return hit(id)&&(l.q||l.k)?(S.stage===2?'<span class="st bad">wycofana</span>':'<span class="st bad">zablokowana</span>'):l.q?'<span class="st ok">na stanie</span>':'<span class="st neu">zużyta</span>'};
+const lots=()=>{const f=($('szukaj')?.value||'').toLowerCase().trim();const r=Object.keys(L).reverse().filter(k=>(L[k].no+' '+L[k].n+' '+(L[k].src||'')).toLowerCase().includes(f));
+return r.length?`<table class="stack"><thead><tr><th>Partia</th><th>Produkt</th><th>Data</th><th class="n">Na stanie</th><th>Status</th><th></th></tr></thead><tbody>${r.map(k=>{const l=L[k];return `<tr><td><b class="ln">${l.no}</b></td><td>${l.n}${l.src?`<br><span class="m">${l.src}</span>`:''}</td><td data-l="Data">${l.d}</td><td class="n" data-l="Na stanie">${nf(l.q)} ${l.u}</td><td>${stat(k)}</td><td>${l.k?`<a href="#firma-${l.k}">Karta partii</a>`:`<a href="#firma-wycofanie" data-s="${k}">Dokąd trafiła</a>`}</td></tr>`}).join('')}</tbody></table>`:'<p>Nie ma takiej partii. Sprawdź numer albo wpisz nazwę produktu lub dostawcy.</p>'};
+const V={};
+V.firma=()=>`<h1>Partie</h1><div class="g3"><div class="box"><b>${Object.values(L).filter(l=>l.q).length}</b><span class="m">partie na stanie</span></div><div class="box"><b>${nf(2950)}</b><span class="m">sztuk sera wydanych</span></div><div class="box"><b>${S.stage===1?1:0}</b><span class="m">otwartych spraw wycofania</span></div></div>
+<div class="box"><label for="szukaj"><b>Numer partii, produkt lub dostawca</b></label><input id="szukaj" type="search" placeholder="np. P-26-004871-3 albo Kalinowo" style="margin:6px 0 14px"><div id="lots">${lots()}</div></div>`;
+const chart=p=>{const n=Math.ceil(p.days/7),X=i=>50+i/(n-1)*345,Y=t=>20+(15.500-t)/6.500*170,pt=[...Array(n)].map((_,i)=>[X(i),Y(12+.55*Math.sin(i*.8)+.35*Math.sin(i*2.100+1))]),ei=9.600;
+return `<svg viewBox="0 0 400 226" role="img" aria-label="Średnia temperatura tygodniowa w dojrzewalni, limit od 10 do 14 stopni" style="width:100%"><rect x="50" y="${Y(14)}" width="345" height="${Y(10)-Y(14)}" fill="var(--soft)"/>${[10,12,14].map(t=>`<text x="38" y="${Y(t)+5}" text-anchor="end" font-size="14" fill="var(--mut)">${t} °C</text>`).join('')}
+<polyline points="${pt.map(a=>a.map(v=>v.toFixed(1)).join()).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="${X(ei)}" cy="${Y(14.600)}" r="5" fill="var(--red)"/><text x="${X(ei)+(n<20?-11:11)}" text-anchor="${n<20?'end':'start'}" y="${Y(14.600)+5}" font-size="14" fill="var(--ink)">18.08: 14,6 °C przez 9 min</text>
+<text x="50" y="220" font-size="14" fill="var(--mut)">12.06.2026</text><text x="395" y="220" text-anchor="end" font-size="14" fill="var(--mut)">${L[p.id].d}</text></svg>`};
+const card=k=>{const p=P[k],l=L[p.id],b=hit(p.id),pass=b?(S.stage===2?'<span class="st bad">ostrzeżenie o wycofaniu</span>':'<span class="st warn">nowe wersje wstrzymane</span>'):'<span class="st ok">opublikowany, wersja 2</span>';
+return `<div class="box lh"><div><h1>${l.n}</h1><p style="margin:6px 0 10px"><b>${l.no}</b> <span class="m">GTIN ${p.gtin}</span></p><p class="row" style="gap:8px">${stat(p.id)}<span>${nf(l.q)} szt. na stanie, ${nf(l.out.reduce((s,o)=>s+o[1],0))} szt. wydanych</span></p></div><div class="q">${qr(k)}</div></div>
+<div class="box gr"><h2>Skąd pochodzi i dokąd trafiła</h2><div class="scroll" tabindex="0" aria-label="Genealogia partii">${graph(back(p.id))}</div></div>
+<div class="box"><h2>Przebieg procesu</h2><table class="stack"><thead><tr><th>Kiedy</th><th>Stanowisko</th><th>Weszło</th><th>Wyszło</th><th>Bilans masy</th></tr></thead><tbody>${p.docs.map(d=>d.map(t=>t.replace(/(\d) (\d{3}|kg|l|szt)/g,'$1\u00a0$2').replace(/(\d) (kg|l|szt)/g,'$1\u00a0$2'))).map(d=>`<tr><td>${d[0]}<br><span class="m">${d[1]}</span></td><td><b>${d[2]}</b>${d[3]?`<br><span class="m">${d[3]}</span>`:''}</td><td data-l="Weszło">${d[4]}</td><td data-l="Wyszło">${d[5]}<br><span class="m">${d[6]}</span></td><td><span class="st ok">zgodny</span><br><span class="m">${d[7]}</span></td></tr>`).join('')}</tbody></table></div>
+<div class="box"><h2>Źródła mleka</h2><table class="stack"><thead><tr><th>Dostawca</th><th>Partia</th><th>Przyjęcie</th><th>System utrzymania</th><th class="n">Udział</th></tr></thead><tbody>${p.src.map(([s,v])=>{const a=L[s];return `<tr><td><b>${a.src}</b><br><span class="m">${a.reg}, zgoda na nazwę: ${a.ok}</span></td><td><span class="ln">${a.no}</span></td><td>${a.d}, ${a.h}<br><span class="m">${nf(a.vol)} l, ${a.t} °C, antybiotyki: nie wykryto</span></td><td>${a.chow}<br><span class="m">karta gospodarstwa ważna do 30.04.2027</span></td><td class="n" data-l="Udział"><b>${v}%</b></td></tr>`}).join('')}</tbody></table></div>
+<div class="g2"><div class="box"><h2>Dojrzewalnia 1, ${p.days} dni</h2><div class="scroll" tabindex="0" aria-label="Wykres temperatury">${chart(p)}</div><p class="m">Średnia tygodniowa, limit 10–14 °C. Przekroczenie krótsze niż tolerowane 15 minut, bez alarmu.</p></div>
+<div class="box"><h2>Paszport dla klienta</h2><p>${pass}</p><p style="margin:14px 0 4px"><b>„Mleko od krów z wypasu pastwiskowego”</b></p><p>${p.past===100?'<span class="st ok">spełnione</span> udział 100%, wymagane 100%':`<span class="st warn">niespełnione</span> udział ${p.past}%, wymagane 100%. Hasła nie ma na stronie klienta.`}</p><p class="m" style="margin:14px 0">Klient nie zobaczy numerów partii mleka, ilości, operatorów ani dostawców bez zgody.</p><a class="btn" href="#klient-${k}">Zobacz jak klient</a></div></div>
+<div class="box"><h2>Wydania</h2><table><thead><tr><th>Odbiorca</th><th>Data</th><th class="n">Sztuk</th></tr></thead><tbody>${l.out.map(o=>`<tr><td>${o[0]}</td><td>${o[2]}</td><td class="n">${nf(o[1])}</td></tr>`).join('')}</tbody></table></div>`};
+V['firma-lakowy']=()=>card('lakowy');V['firma-kanapkowy']=()=>card('kanapkowy');
+V['firma-wycofanie']=()=>{const s=fwd(S.start),w=['W1','W2'].filter(i=>s.has(i)),out=w.flatMap(i=>L[i].out.map(o=>[...o,i])),sum=out.reduce((a,o)=>a+o[1],0),st=w.reduce((a,i)=>a+L[i].q,0),rc=new Set(out.map(o=>o[0])).size;
+return `<h1>Wycofanie</h1><div class="box"><label for="start-partia"><b>Podejrzana partia</b></label><select id="start-partia" style="margin-top:6px" ${S.stage?'disabled':''}>${['A','B','C','K','O','P1','P2'].map(k=>`<option value="${k}" ${k===S.start?'selected':''}>${L[k].n}${L[k].src?', '+L[k].src:''} (${L[k].no})</option>`).join('')}</select></div>
+<div class="g3"><div class="box"><b>${nf(sum)}</b><span class="m">sztuk u odbiorców (${rc})</span></div><div class="box"><b>${nf(st)}</b><span class="m">sztuk na stanie</span></div><div class="box"><b>${w.length} z 2</b><span class="m">serów objętych</span></div></div>
+<div class="box"><h2>${['Zablokuj ser, który został na stanie','Sprawa W-26-0007: podejmij decyzję','Sprawa W-26-0007 zamknięta: wycofanie od konsumentów'][S.stage]}</h2><p style="margin-bottom:14px;max-width:70ch">${['System utworzy sprawę i zablokuje wszystkie partie zaznaczone na schemacie. Strona klienta jeszcze się nie zmieni.','Partie na stanie są zablokowane. Decyzja o wycofaniu od konsumentów od razu zamieni strony tych serów w ostrzeżenie.','Klient, który zeskanuje kod z objętego sera, widzi teraz ostrzeżenie zamiast opisu.'][S.stage]}</p><div class="row">${['<button class="btn red" id="blokuj">Utwórz sprawę i zablokuj</button>','<button class="btn red" id="wycofaj">Wycofaj od konsumentów</button><button class="btn alt" id="odblokuj">Odblokuj partie</button>',w.map(i=>`<a class="btn" href="#klient-${L[i].k}">${L[i].n.replace(' 250 g','')} u klienta</a>`).join('')+'<button class="btn alt" id="odblokuj">Przywróć dane pokazu</button>'][S.stage]}</div></div>
+<div class="box gr"><h2>Zakres: wszystko, co powstało z tej partii</h2><div class="scroll" tabindex="0" aria-label="Zakres wycofania">${graph(s,1)}</div></div>
+<div class="box"><h2>Kogo powiadomić</h2><table><thead><tr><th>Odbiorca</th><th>Partia</th><th class="n">Sztuk</th></tr></thead><tbody>${out.map(o=>`<tr><td>${o[0]}</td><td>${L[o[3]].n}<br><span class="m ln">${L[o[3]].no}</span></td><td class="n">${nf(o[1])}</td></tr>`).join('')}</tbody></table></div>`};
+
+// ---- nawigacja ----
+let last='';
+const show=()=>{load();let h=location.hash.slice(1);if(!V[h]&&!/^klient-(lakowy|kanapkowy)$/.test(h))h='start';const v=h.split('-')[0];
+for(const x of['start','klient','firma'])$('v-'+x).hidden=x!==v;
+if(v==='klient'){const k=h.slice(7);$('v-klient').innerHTML=`<nav class="pick" aria-label="Produkt w pokazie"><span>Skanujesz:</span>${Object.keys(P).map(x=>`<a href="#klient-${x}" ${x===k?'aria-current="page"':''}>${P[x].name}</a>`).join('')}</nav>`+client(k)}
+if(v==='firma')$('app').innerHTML=V[h]();
+document.querySelectorAll('#bar a').forEach(a=>a.hash.slice(1).split('-')[0]===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+document.querySelectorAll('#side a').forEach(a=>a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(h!==last)scrollTo(0,0);last=h};
+const set=o=>{Object.assign(S,o);save();show()};
+$('app').addEventListener('click',e=>{const t=e.target,d=t.closest('[data-s]');if(d){if(!S.stage){S.start=d.dataset.s;save()}}
+if(t.id==='blokuj')set({stage:1});if(t.id==='wycofaj')set({stage:2});if(t.id==='odblokuj')set({stage:0})});
+$('app').addEventListener('change',e=>{if(e.target.id==='start-partia'){set({start:e.target.value});$('start-partia').focus()}});
+$('app').addEventListener('input',e=>{if(e.target.id==='szukaj')$('lots').innerHTML=lots()});
+$('pic').innerHTML=cheese('#1d3fa6',1)+`<div class="tag">${qr('lakowy')}Zeskanuj, żeby poznać ten ser</div>`;
+$('phone').innerHTML=client('lakowy',1);
+$('wing').classList.add('gr');$('wing').innerHTML=graph(back('W1'));
+addEventListener('hashchange',show);addEventListener('storage',show);show();
+}</script></body></html>
